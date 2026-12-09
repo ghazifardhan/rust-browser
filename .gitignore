@@ -1,0 +1,17 @@
+# Build outputs (binaries are published as release assets, not committed)
+/artifacts/
+/target/
+/servo/target/
+
+# Servo local build config
+/servo/.servobuild
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
